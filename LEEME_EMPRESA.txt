@@ -1,0 +1,16 @@
+VERSIÓN EMPRESA
+
+Qué incluye:
+- compresión automática de fotos
+- impresión mejorada
+- copia de seguridad JSON
+- diseño pro con logo
+- más estabilidad en iPhone
+- contador de fotos y tamaño
+
+Para actualizar GitHub:
+1. descomprime el ZIP
+2. sube los archivos de esta carpeta a la raíz del repositorio
+3. sustituye los anteriores
+4. espera 1-2 minutos
+5. recarga la app en el iPhone
